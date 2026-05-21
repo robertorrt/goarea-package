@@ -1,0 +1,2 @@
+# goarea-package
+Package Go
